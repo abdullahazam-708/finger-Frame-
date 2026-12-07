@@ -1339,6 +1339,27 @@ input:focus-visible {
   display: block;
 }
 
+.guide-promo-wrap {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.guide-promo-label {
+  font-size: 0.78rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--accent-cyan);
+}
+
+.guide-promo-video {
+  width: 100%;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--border-subtle);
+  background: #020617;
+}
+
 .modal-footer--split {
   justify-content: space-between;
 }

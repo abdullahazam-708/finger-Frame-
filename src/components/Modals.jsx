@@ -241,6 +241,17 @@ export function HelpModal({ open, onClose }) {
               save WebM video.
             </li>
           </ol>
+          <div className="guide-promo-wrap">
+            <p className="guide-promo-label">Promotional Demo Video</p>
+            <video
+              className="guide-promo-video"
+              src="/videos/finger-frame-promo.mp4"
+              poster="/images/finger-frame-banner.svg"
+              controls
+              preload="metadata"
+              playsInline
+            />
+          </div>
         </div>
 
         <div className="modal-footer">

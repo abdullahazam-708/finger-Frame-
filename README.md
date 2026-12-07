@@ -18,6 +18,12 @@ A browser-based augmented reality (AR) application built with **React**, **Next.
 
 ---
 
+## Promotional Video
+
+- Watch or download the 720p promotional demo video: [finger-frame-promo.mp4](./public/videos/finger-frame-promo.mp4) (`1280×720`, 30fps H.264, 14s) — also playable inside the app's **Guide** modal.
+
+---
+
 ## Features
 
 - **React + Next.js App Router Architecture**: Modular client components (`Header`, `PreviewStage`, `ControlPanel`, `EffectsSidebar`, `Modals`, `FingerFrameStudio`) backed by reusable CV and Canvas engines under `src/lib/`.
@@ -48,6 +54,8 @@ Finger Frame/
 │   ├── icons/
 │   │   └── logo.svg
 │   ├── images/                  # Project showcase banner, gesture guide, & effects art
+│   ├── videos/
+│   │   └── finger-frame-promo.mp4 # 720p 30fps promotional demo video
 │   └── wasm/                    # Local MediaPipe Tasks Vision WASM binaries
 └── src/
     ├── app/
