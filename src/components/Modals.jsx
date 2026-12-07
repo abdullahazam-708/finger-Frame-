@@ -195,7 +195,7 @@ export function HelpModal({ open, onClose }) {
         if (e.target === e.currentTarget) onClose();
       }}
     >
-      <div className="modal-card">
+      <div className="modal-card modal-card--guide">
         <div className="modal-header">
           <div>
             <h2 id="helpModalTitle" className="modal-title">
@@ -215,6 +215,11 @@ export function HelpModal({ open, onClose }) {
         </div>
 
         <div className="modal-body">
+          <img
+            src="/images/gesture-guide.svg"
+            alt="Finger Frame two-hand framing and air-pinch lock gesture diagram"
+            className="guide-diagram"
+          />
           <ol className="guide-list">
             <li>
               <strong>Start Camera &amp; Tracking:</strong> Click <em>Start Camera</em>, allow webcam

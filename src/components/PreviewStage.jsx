@@ -164,6 +164,13 @@ export default function PreviewStage({
                 <strong>3.</strong> Frame with both hands &amp; pinch to lock
               </li>
             </ol>
+            {!placeholder.isError && (
+              <img
+                src="/images/gesture-guide.svg"
+                alt="Hand framing and air-pinch lock gesture guide"
+                className="placeholder-diagram"
+              />
+            )}
             <div className="placeholder-meta">
               <span>16:9 AR Stage</span>
               <span aria-hidden="true">•</span>

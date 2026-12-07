@@ -1,6 +1,20 @@
 # Finger Frame (React + Next.js)
 
+![Finger Frame AR Showcase](./public/images/finger-frame-banner.svg)
+
 A browser-based augmented reality (AR) application built with **React**, **Next.js (App Router)**, **WebRTC**, **MediaPipe HandLandmarker**, **Canvas 2D**, and the **MediaRecorder API**. Hold up both hands to create a floating rectangular window between your thumbs and index fingers, resize and rotate it in mid-air, lock it with an air-pinch, apply 12 real-time visual effects exclusively inside the frame, and record downloadable WebM videos.
+
+---
+
+## How Gesture Framing Works
+
+![Finger Frame Gesture Guide](./public/images/gesture-guide.svg)
+
+---
+
+## Visual Effects Showcase
+
+![Finger Frame 12 Real-Time Effects](./public/images/effects-showcase.svg)
 
 ---
 
@@ -33,6 +47,7 @@ Finger Frame/
 ├── public/
 │   ├── icons/
 │   │   └── logo.svg
+│   ├── images/                  # Project showcase banner, gesture guide, & effects art
 │   └── wasm/                    # Local MediaPipe Tasks Vision WASM binaries
 └── src/
     ├── app/

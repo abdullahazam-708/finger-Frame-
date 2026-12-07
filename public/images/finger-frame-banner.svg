@@ -1,0 +1,175 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 640" fill="none" role="img" aria-label="Finger Frame AR Gesture Viewport Showcase Banner">
+  <defs>
+    <linearGradient id="bg-grad" x1="0" y1="0" x2="1280" y2="640" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#060a13" />
+      <stop offset="55%" stop-color="#0b1324" />
+      <stop offset="100%" stop-color="#070c17" />
+    </linearGradient>
+    <radialGradient id="glow-cyan" cx="0.25" cy="0.3" r="0.55">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="glow-indigo" cx="0.82" cy="0.72" r="0.5">
+      <stop offset="0%" stop-color="#818cf8" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#818cf8" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="brand-grad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#f8fafc" />
+      <stop offset="100%" stop-color="#7dd3fc" />
+    </linearGradient>
+    <linearGradient id="frame-interior" x1="560" y1="185" x2="1080" y2="480" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0f172a" />
+      <stop offset="50%" stop-color="#1e1b4b" />
+      <stop offset="100%" stop-color="#082f49" />
+    </linearGradient>
+    <clipPath id="ar-quad-clip">
+      <polygon points="620,185 1045,155 1085,445 660,475" />
+    </clipPath>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#38bdf8" stroke-opacity="0.06" stroke-width="1" />
+    </pattern>
+  </defs>
+
+  <!-- Background & Ambient Glows -->
+  <rect width="1280" height="640" fill="url(#bg-grad)" />
+  <rect width="1280" height="640" fill="url(#grid)" />
+  <rect width="1280" height="640" fill="url(#glow-cyan)" />
+  <rect width="1280" height="640" fill="url(#glow-indigo)" />
+
+  <!-- Outer Frame Border -->
+  <rect x="20" y="20" width="1240" height="600" rx="24" stroke="#94a3b8" stroke-opacity="0.16" stroke-width="1.5" />
+
+  <!-- Left Column: Brand & Feature Summary -->
+  <g transform="translate(76, 118)">
+    <!-- Logo Mark -->
+    <rect x="0" y="0" width="64" height="64" rx="16" fill="#0f172a" stroke="#38bdf8" stroke-width="2.2" />
+    <path d="M16 28V18C16 16.9 16.9 16 18 16H28" stroke="#38bdf8" stroke-width="3.5" stroke-linecap="round" />
+    <path d="M48 36V46C48 47.1 47.1 48 46 48H36" stroke="#818cf8" stroke-width="3.5" stroke-linecap="round" />
+    <rect x="25" y="25" width="14" height="14" rx="3" stroke="#38bdf8" stroke-width="2" stroke-dasharray="3 2" />
+    <circle cx="32" cy="32" r="2.4" fill="#38bdf8" />
+
+    <!-- Badge -->
+    <g transform="translate(82, 16)">
+      <rect width="236" height="32" rx="16" fill="#0f172a" stroke="#10b981" stroke-opacity="0.5" />
+      <circle cx="18" cy="16" r="4.5" fill="#10b981" />
+      <text x="32" y="21" fill="#a7f3d0" font-family="Inter, Segoe UI, system-ui, sans-serif" font-size="13" font-weight="600">
+        React · Next.js · MediaPipe AR
+      </text>
+    </g>
+
+    <!-- Title & Copy -->
+    <text x="0" y="132" fill="url(#brand-grad)" font-family="Inter, Segoe UI, system-ui, sans-serif" font-size="60" font-weight="800" letter-spacing="-1.5">
+      Finger Frame
+    </text>
+    <text x="0" y="176" fill="#94a3b8" font-family="Inter, Segoe UI, system-ui, sans-serif" font-size="22" font-weight="500">
+      Mid-Air AR Gesture Window &amp; Real-Time Visual Effects
+    </text>
+
+    <!-- Feature Pills -->
+    <g transform="translate(0, 218)" font-family="Inter, Segoe UI, system-ui, sans-serif" font-size="14" font-weight="600">
+      <rect x="0" y="0" width="154" height="38" rx="10" fill="#121c30" stroke="#38bdf8" stroke-opacity="0.35" />
+      <text x="18" y="24" fill="#e2e8f0">21-Point Tracking</text>
+
+      <rect x="168" y="0" width="160" height="38" rx="10" fill="#121c30" stroke="#10b981" stroke-opacity="0.35" />
+      <text x="186" y="24" fill="#e2e8f0">12 Live AR Effects</text>
+
+      <rect x="0" y="52" width="166" height="38" rx="10" fill="#121c30" stroke="#fbbf24" stroke-opacity="0.35" />
+      <text x="18" y="76" fill="#e2e8f0">Air-Pinch Locking</text>
+
+      <rect x="180" y="52" width="178" height="38" rx="10" fill="#121c30" stroke="#f43f5e" stroke-opacity="0.4" />
+      <text x="198" y="76" fill="#e2e8f0">30fps WebM Capture</text>
+    </g>
+
+    <text x="0" y="388" fill="#64748b" font-family="ui-monospace, Menlo, monospace" font-size="13">
+      WebRTC · @mediapipe/tasks-vision · Canvas 2D ctx.clip() · Web Worker
+    </text>
+  </g>
+
+  <!-- Right Column: Virtual AR Viewport Illustration -->
+  <g transform="translate(0, 0)">
+    <!-- Stage Card -->
+    <rect x="520" y="74" width="684" height="492" rx="22" fill="#09101f" stroke="#94a3b8" stroke-opacity="0.22" stroke-width="1.5" />
+
+    <!-- Top Stage HUD Pills -->
+    <rect x="544" y="96" width="172" height="28" rx="14" fill="#070b14" stroke="#10b981" stroke-opacity="0.45" />
+    <circle cx="560" cy="110" r="4" fill="#10b981" />
+    <text x="572" y="114" fill="#e2e8f0" font-family="Inter, system-ui, sans-serif" font-size="11.5" font-weight="600">Tracking: 2 Hands</text>
+
+    <rect x="726" y="96" width="142" height="28" rx="14" fill="#070b14" stroke="#38bdf8" stroke-opacity="0.45" />
+    <text x="740" y="114" fill="#38bdf8" font-family="Inter, system-ui, sans-serif" font-size="11.5" font-weight="700">Effect: Glitch</text>
+
+    <rect x="1084" y="96" width="96" height="28" rx="14" fill="#070b14" stroke="#f43f5e" stroke-opacity="0.55" />
+    <circle cx="1100" cy="110" r="4" fill="#f43f5e" />
+    <text x="1112" y="114" fill="#fecdd3" font-family="ui-monospace, monospace" font-size="11" font-weight="700">REC 00:14</text>
+
+    <!-- Inside-Frame Clipped Glitch Visual -->
+    <g clip-path="url(#ar-quad-clip)">
+      <rect x="580" y="140" width="540" height="360" fill="url(#frame-interior)" />
+      <!-- RGB Glitch Chromatic Slices -->
+      <rect x="615" y="210" width="460" height="18" fill="#38bdf8" fill-opacity="0.22" />
+      <rect x="635" y="265" width="420" height="28" fill="#f43f5e" fill-opacity="0.26" />
+      <rect x="605" y="328" width="480" height="14" fill="#a855f7" fill-opacity="0.24" />
+      <rect x="640" y="382" width="400" height="22" fill="#22d3ee" fill-opacity="0.2" />
+      <!-- Stylized Glitch Silhouette Subject -->
+      <circle cx="852" cy="272" r="52" fill="#f43f5e" fill-opacity="0.38" />
+      <circle cx="842" cy="270" r="52" fill="#38bdf8" fill-opacity="0.42" />
+      <circle cx="847" cy="271" r="50" fill="#e2e8f0" fill-opacity="0.18" stroke="#38bdf8" stroke-width="2" />
+      <path d="M750 450 C760 365 935 365 945 450" fill="#38bdf8" fill-opacity="0.25" stroke="#a855f7" stroke-width="2" />
+      <!-- Scanlines -->
+      <path d="M600 180 H1100 M600 200 H1100 M600 220 H1100 M600 240 H1100 M600 260 H1100 M600 280 H1100 M600 300 H1100 M600 320 H1100 M600 340 H1100 M600 360 H1100 M600 380 H1100 M600 400 H1100 M600 420 H1100 M600 440 H1100" stroke="#020617" stroke-opacity="0.35" stroke-width="2" />
+    </g>
+
+    <!-- Virtual Quadrilateral Frame Outline -->
+    <polygon points="620,185 1045,155 1085,445 660,475" fill="none" stroke="#10b981" stroke-width="2.5" stroke-dasharray="10 7" />
+
+    <!-- Rotated Corner L-Brackets -->
+    <path d="M618 220 L620 185 L655 182" stroke="#10b981" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M1010 158 L1045 155 L1050 190" stroke="#10b981" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M1080 410 L1085 445 L1050 448" stroke="#10b981" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M695 472 L660 475 L655 440" stroke="#10b981" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round" />
+
+    <!-- Frame Badge -->
+    <rect x="748" y="136" width="212" height="26" rx="13" fill="#070b14" stroke="#10b981" stroke-width="1.5" />
+    <text x="763" y="153" fill="#10b981" font-family="ui-monospace, Menlo, monospace" font-size="11" font-weight="700">
+      FRAME READY · Glitch · 426×290
+    </text>
+
+    <!-- Left Hand Skeleton (Cyan) -->
+    <g stroke="#38bdf8" stroke-width="2.5" stroke-linecap="round" opacity="0.9">
+      <line x1="575" y1="455" x2="600" y2="390" />
+      <line x1="600" y1="390" x2="630" y2="335" />
+      <line x1="630" y1="335" x2="660" y2="475" />
+      <line x1="575" y1="455" x2="585" y2="310" />
+      <line x1="585" y1="310" x2="602" y2="245" />
+      <line x1="602" y1="245" x2="620" y2="185" />
+    </g>
+    <!-- Left Hand Landmarks -->
+    <circle cx="575" cy="455" r="5" fill="#38bdf8" stroke="#070b14" stroke-width="1.5" />
+    <circle cx="600" cy="390" r="4.5" fill="#38bdf8" />
+    <circle cx="585" cy="310" r="4.5" fill="#38bdf8" />
+    <circle cx="602" cy="245" r="4.5" fill="#38bdf8" />
+    <!-- Highlighted Fingertips Left -->
+    <circle cx="620" cy="185" r="11" stroke="#34d399" stroke-width="2.5" />
+    <circle cx="620" cy="185" r="5.5" fill="#34d399" />
+    <circle cx="660" cy="475" r="11" stroke="#fbbf24" stroke-width="2.5" />
+    <circle cx="660" cy="475" r="5.5" fill="#fbbf24" />
+
+    <!-- Right Hand Skeleton (Violet) -->
+    <g stroke="#a78bfa" stroke-width="2.5" stroke-linecap="round" opacity="0.9">
+      <line x1="1140" y1="425" x2="1115" y2="355" />
+      <line x1="1115" y1="355" x2="1085" y2="295" />
+      <line x1="1085" y1="295" x2="1045" y2="155" />
+      <line x1="1140" y1="425" x2="1125" y2="380" />
+      <line x1="1125" y1="380" x2="1105" y2="415" />
+      <line x1="1105" y1="415" x2="1085" y2="445" />
+    </g>
+    <circle cx="1140" cy="425" r="5" fill="#a78bfa" stroke="#070b14" stroke-width="1.5" />
+    <circle cx="1115" cy="355" r="4.5" fill="#a78bfa" />
+    <circle cx="1125" cy="380" r="4.5" fill="#a78bfa" />
+    <!-- Highlighted Fingertips Right -->
+    <circle cx="1045" cy="155" r="11" stroke="#fbbf24" stroke-width="2.5" />
+    <circle cx="1045" cy="155" r="5.5" fill="#fbbf24" />
+    <circle cx="1085" cy="445" r="11" stroke="#34d399" stroke-width="2.5" />
+    <circle cx="1085" cy="445" r="5.5" fill="#34d399" />
+  </g>
+</svg>

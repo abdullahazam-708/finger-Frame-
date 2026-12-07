@@ -1317,6 +1317,28 @@ input:focus-visible {
   max-width: 760px;
 }
 
+.modal-card--guide {
+  max-width: 640px;
+}
+
+.guide-diagram {
+  width: 100%;
+  height: auto;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--border-subtle);
+  display: block;
+}
+
+.placeholder-diagram {
+  width: 100%;
+  max-width: 360px;
+  height: auto;
+  margin: 0 auto 14px;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--border-subtle);
+  display: block;
+}
+
 .modal-footer--split {
   justify-content: space-between;
 }
