@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none" role="img" aria-label="Finger Frame Logo">
+  <defs>
+    <linearGradient id="ff-grad" x1="8" y1="8" x2="56" y2="56" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38bdf8" />
+      <stop offset="100%" stop-color="#818cf8" />
+    </linearGradient>
+  </defs>
+  <rect x="4" y="4" width="56" height="56" rx="14" fill="#0f172a" stroke="url(#ff-grad)" stroke-width="2.5" />
+  <path d="M18 28V20C18 18.8954 18.8954 18 20 18H28" stroke="#38bdf8" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M46 36V44C46 45.1046 45.1046 46 44 46H36" stroke="#818cf8" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M39 18H44C45.1046 18 46 18.8954 46 20V25" stroke="#38bdf8" stroke-opacity="0.45" stroke-width="2.5" stroke-linecap="round" />
+  <path d="M25 46H20C18.8954 46 18 45.1046 18 44V39" stroke="#818cf8" stroke-opacity="0.45" stroke-width="2.5" stroke-linecap="round" />
+  <rect x="25" y="25" width="14" height="14" rx="3" stroke="url(#ff-grad)" stroke-width="2" stroke-dasharray="3 2" />
+  <circle cx="32" cy="32" r="2.2" fill="#38bdf8" />
+</svg>
